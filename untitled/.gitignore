@@ -1,0 +1,17 @@
+# Arquivos compilados Java
+*.class
+bin/
+target/
+out/
+
+# IDEs (IntelliJ / Eclipse / VS Code)
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Arquivos de log e SO
+*.log
+.DS_Store
