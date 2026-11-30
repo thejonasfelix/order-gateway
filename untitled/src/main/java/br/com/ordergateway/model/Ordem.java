@@ -7,8 +7,10 @@ public class Ordem {
     private Double preco;
     private String tipoOrdem;
 
-    public Ordem(Integer id, String codigoAtivo, Integer quantidade, Double preco, String tipoOrdem) {
-        this.id = id;
+    public Ordem() {
+    }
+
+    public Ordem(String codigoAtivo, Integer quantidade, Double preco, String tipoOrdem) {
         this.codigoAtivo = codigoAtivo;
         this.quantidade = quantidade;
         this.preco = preco;

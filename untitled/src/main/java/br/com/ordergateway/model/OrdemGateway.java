@@ -5,8 +5,12 @@ public class OrdemGateway extends Ordem{
     private Double limiteSlippageMaximo;
     private String statusRoteamento;
 
-    public OrdemGateway(Integer id, String codigoAtivo, Integer quantidade, Double preco, String tipoOrdem, Integer portaEntrada, Double limiteSlippageMaximo, String statusRoteamento) {
-        super(id, codigoAtivo, quantidade, preco, tipoOrdem);
+    public OrdemGateway() {
+        super();
+    }
+
+    public OrdemGateway(String codigoAtivo, Integer quantidade, Double preco, String tipoOrdem, Integer portaEntrada, Double limiteSlippageMaximo, String statusRoteamento) {
+        super(codigoAtivo, quantidade, preco, tipoOrdem);
         this.portaEntrada = portaEntrada;
         this.limiteSlippageMaximo = limiteSlippageMaximo;
         this.statusRoteamento = statusRoteamento;
