@@ -35,4 +35,19 @@ public class OrdemGateway extends Ordem{
     public void setStatusRoteamento(String statusRoteamento) {
         this.statusRoteamento = statusRoteamento;
     }
+
+    public boolean validarSlippage(Double precoExecucao) {
+        Double diferenca = Math.abs(precoExecucao - getPreco());
+        return diferenca <= limiteSlippageMaximo;
+    }
+
+    public void atualizarStatus(String novoStatus) {
+        this.statusRoteamento = novoStatus;
+    }
+
+    @Override
+    public String exibirResumo() {
+        return String.format("%s | Porta: %d | Slippage Máx: %.2f | Status: %s",
+                super.exibirResumo(), portaEntrada, limiteSlippageMaximo, statusRoteamento);
+    }
 }

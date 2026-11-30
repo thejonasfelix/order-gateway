@@ -54,4 +54,13 @@ public class Ordem {
     public void setTipoOrdem(String tipoOrdem) {
         this.tipoOrdem = tipoOrdem;
     }
+
+    public double calcularValorTotal() {
+        return this.quantidade * this.preco;
+    }
+
+    public String exibirResumo() {
+        return String.format("ID: %d | Ativo: %s | Qtd: %d | Preço: R$ %.2f | Tipo: %s | Total: R$ %.2f",
+                id, codigoAtivo, quantidade, preco, tipoOrdem, calcularValorTotal());
+    }
 }
