@@ -16,6 +16,8 @@ O projeto simula a entrada, validação e roteamento de ordens de negociação (
 
 ##  Estrutura do Projeto (Diagrama UML)
 
+<img width="1109" height="372" alt="Captura de tela_2026-11-29_16-46-36" src="https://github.com/user-attachments/assets/fc50fe28-8651-4114-9b11-2c79417bff69" />
+
 O sistema utiliza **herança**: a classe `OrdemGateway` herda os campos básicos da classe `Ordem` e adiciona as regras específicas do gateway.
 
 ```
@@ -39,6 +41,3 @@ class OrdemGateway {
     }
 
     Ordem <-- OrdemGateway : Herança
-
-´´´
-<img width="1109" height="372" alt="Captura de tela_2026-11-29_16-46-36" src="https://github.com/user-attachments/assets/fc50fe28-8651-4114-9b11-2c79417bff69" />
