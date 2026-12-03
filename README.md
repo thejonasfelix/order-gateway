@@ -19,8 +19,7 @@ O projeto simula a entrada, validação e roteamento de ordens de negociação (
 O sistema utiliza **herança**: a classe `OrdemGateway` herda os campos básicos da classe `Ordem` e adiciona as regras específicas do gateway.
 
 ```
-classDiagram
-    class Ordem {
+class Ordem {
         -Integer id
         -String codigoAtivo
         -Integer quantidade
@@ -30,7 +29,7 @@ classDiagram
         +exibirResumo() String
     }
 
-    class OrdemGateway {
+class OrdemGateway {
         -Integer portaEntrada
         -Double limiteSlippageMaximo
         -String statusRoteamento
@@ -41,5 +40,5 @@ classDiagram
 
     Ordem <-- OrdemGateway : Herança
 
-
+´´´
 <img width="1109" height="372" alt="Captura de tela_2026-11-29_16-46-36" src="https://github.com/user-attachments/assets/fc50fe28-8651-4114-9b11-2c79417bff69" />
